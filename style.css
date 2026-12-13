@@ -1,8 +1,12 @@
 h1 {color: bluesky;
     text-align:center;
+    fount-family:arial, sans-serif;
+    fount-weight:700px;
    }
-p {color:lightbrow;
+
+p {color:lightcoral;
    text-align:center;
   }
-body{background:whitcream;
+
+body{background: ivory;
     }

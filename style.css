@@ -16,4 +16,8 @@ img {
     height: auto;
     display: block;
     margin: auto;
-    }
+}
+
+a{
+    text-align:center
+}

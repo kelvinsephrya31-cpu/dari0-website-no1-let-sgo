@@ -12,7 +12,8 @@ body{background: ivory;
     }
 
 img {
-    width: 150px;
+    width: 200px;
+    border-radius:50%
      height: auto;
      display: block;
      margin: auto;

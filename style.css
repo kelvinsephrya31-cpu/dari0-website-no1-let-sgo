@@ -10,3 +10,10 @@ p {color: lightcoral;
 
 body{background: ivory;
     }
+
+img {
+    widht: 200px;
+     height: auto;
+     display: block;
+     margin: auto;
+    }

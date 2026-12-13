@@ -1,1 +1,8 @@
-h1 {colord: bluesky;}
+h1 {color: bluesky;
+    text-align:center;
+   }
+p {color:lightbrow;
+   text-align:center;
+  }
+body{background:whitcream;
+    }

@@ -18,17 +18,17 @@ img {
     margin: auto;
 }
 
-a{
+a {
     text-align:center;
 }
 
 .tombol{
-    background-color:aqua;
-    color:white;
+    background-color:bluesky;
+    color:black;
 }
 
 .tombol{
-    pandding: 15px 30px;
+    pandding: 40px 50px
     border-radius: 30px;
     text-decoration: none;
 }

@@ -22,3 +22,16 @@ a{
     text-align:center;
 }
 
+.tombol{
+    background-color:aqua;
+    color:white;
+}
+
+.tombol{
+    pandding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+.tombol:hover{
+    background-color:darked;
+}

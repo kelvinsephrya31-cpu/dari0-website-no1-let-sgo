@@ -16,6 +16,7 @@ img {
     height: auto;
     display: block;
     margin: auto;
+    border-radius:50px;
 }
 
 a {
@@ -25,13 +26,9 @@ a {
 .tombol{
     background-color:bluesky;
     color:black;
-}
-
-.tombol{
     pandding: 40px 50px;
     border-radius: 50px;
     text-decoration: none;
-}
 .tombol:hover{
     background-color:darked;
 }

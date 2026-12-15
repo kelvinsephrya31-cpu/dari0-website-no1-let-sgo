@@ -28,8 +28,8 @@ a {
 }
 
 .tombol{
-    pandding: 40px 50px
-    border-radius: 30px;
+    pandding: 40px 50px;
+    border-radius: 50px;
     text-decoration: none;
 }
 .tombol:hover{

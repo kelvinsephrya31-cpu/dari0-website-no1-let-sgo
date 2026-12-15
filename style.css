@@ -26,10 +26,12 @@ a {
 
 .tombol{
     background-color:bluesky;
-    color:black;
+    color:black;}
+.tombol{
     pandding: 40px 50px;
     border-radius: 50px;
-    text-decoration: none;
+    text-decoration: none;}
 .tombol:hover{
-    background-color:darked;
-}
+    background-color:darked;}
+
+

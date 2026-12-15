@@ -1,11 +1,12 @@
 h1 {color: skyblue;
     text-align: center;
      font-family: arial, sans-serif;
-    font-weight: 700;
+    font-weight: 800;
    }
 
 p {color: lightcoral;
    text-align: center;
+   background-color:  tomato;
   }
 
 body{background: ivory;
@@ -26,12 +27,15 @@ a {
 
 .tombol{
     background-color:bluesky;
-    color:black;}
+    color:black;
+}
 .tombol{
     pandding: 40px 50px;
     border-radius: 50px;
-    text-decoration: none;}
+    text-decoration: none;
+}
 .tombol:hover{
-    background-color:darked;}
+    background-color:darked;
+}
 
 
